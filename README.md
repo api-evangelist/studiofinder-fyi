@@ -64,5 +64,119 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-studiofinder.fyi is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://studiofinder.fyi/
+Studiofinder is an online platform that aggregates and compares thousands of recording studios across North America. Users can browse studios by location, class type, and amenities, view detailed listings, compare costs, and request free quotes. The service aims to simplify the studio selection process for musicians, producers, and event planners by providing up-to-date information and a searchable database.
+
+**Areas:** Music · Studios · Marketplace · Search · Comparison · Company
+
+## studiofinder.fyi on APIs.io
+
+Everything profiled for studiofinder.fyi is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/studiofinder-fyi/](https://apis.io/providers/studiofinder-fyi/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Studiofinder API](https://apis.io/apis/studiofinder-fyi/studiofinder-api/) — Read studios from Studiofinder. No key is needed.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Studiofinder Fyi Context](https://apis.io/jsonld/studiofinder-fyi/studiofinder-fyi-context/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [studiofinder.fyi Domain Security](https://apis.io/security/studiofinder-fyi/studiofinder-fyi-domain-security/)
+- [studiofinder.fyi Vulnerability Disclosure](https://apis.io/security/studiofinder-fyi/studiofinder-fyi-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [studiofinder.fyi Plans Pricing](https://apis.io/plans/studiofinder-fyi/studiofinder-fyi-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://studiofinder.ca/)
+- [Documentation](https://studiofinder.ca/guides)
+- [Pricing](https://studiofinder.ca/pricing)
+- [Sign up](https://studiofinder.ca/alternatives/registered-massage-therapy)
+- [Support](https://studiofinder.ca/support)
+- [Terms of service](https://studiofinder.ca/terms)
+- [Privacy policy](https://studiofinder.ca/privacy)
+
+## API Evangelist rating
+
+**Kin Score 41.2** — developing · rubric 0.46.3 · scored 2026-12-31
+
+| Facet | Score |
+|---|---|
+| Discoverability | 85.7 |
+| Contract quality | 38.9 |
+| Contract governance | 30.0 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 23.3 |
+| Access clarity | 59.1 |
+
+**Agent readiness 22.7** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+| Account Automation | na |
+
+**Regulatory alignment 25.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/studiofinder-fyi/](https://apis.io/providers/studiofinder-fyi/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for studiofinder.fyi: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/studiofinder-fyi/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
